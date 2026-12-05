@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Purple Snake - Classic Edition
+Comment=Classic retro snake arcade game
+Exec=/usr/games/purple-snake
+Icon=purple-snake
+Terminal=false
+Categories=Game;ArcadeGame;

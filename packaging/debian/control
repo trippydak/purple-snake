@@ -1,0 +1,10 @@
+Package: purple-snake
+Version: 1.0.0
+Section: games
+Priority: optional
+Architecture: amd64
+Maintainer: Purple Snake Project <maintainer@example.invalid>
+Depends: libc6 (>= 2.34), libx11-6, xfonts-base
+Description: Classic purple snake arcade game
+ An original retro desktop Snake game with keyboard controls,
+ progressive difficulty, and a locally saved high score.
